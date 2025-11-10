@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dante Cammareri-Maquetado y Desarrollo Web-DMMA2P-2025</title>
+    <link rel="shortcut icon" href="imagenes/favicon.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./estilo-carpeta/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+<header id="inicio" class="mb-3 border-bottom border-1 p-1 p-lg-3"> 
+
+<nav class="navbar navbar-expand-md bg-transparent" data-bs-theme="dark">
+        <div class="container-fluid justify-content-between">
+            <h1 class="navbar-brand">
+              <a href="index.html"><img src="./imagenes/logo.png" alt="conect" class="d-block d-sm-none"></a>      
+              <a href="index.html"><img src="./imagenes/logo-s.png" alt="conect" class="d-none d-sm-block d-lg-none"></a>      
+              <a href="index.html"><img src="./imagenes/logo-md.png" alt="conect" class="d-none d-lg-block"></a>               
+            </h1>
+            <button class="navbar-toggler d-md-none" type="button" 
+                    data-bs-toggle="offcanvas" data-bs-target="#nav-desplegable">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="d-none d-md-block">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li><a class="nav-link border-end border-2 p-1 pe-3" href="#hero">Inicio</a></li>
+                    <li><a class="nav-link border-end border-2 p-1 pe-3" href="#sec-1">Bajo la nieve</a></li>
+                   <li><a class="nav-link border-end border-2 p-1 pe-3" href="#sec-2">Personajes</a></li>
+                   <li><a class="nav-link border-end border-2 p-1 pe-3" href="#sec-3">Producción</a></li>
+                   <li><a class="nav-link p-1 pe-3" href="#sec-4">Comentar</a></li>               
+                </ul>
+            </div>
+            <div class="offcanvas offcanvas-end d-md-none w-50 border-0 fs-4" id="nav-desplegable">
+                <div class="offcanvas-header pt-3">
+                    <p class="offcanvas-title h2 border-bottom w-100">Menú</p>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav">
+                    <li><a class="nav-link" href="#hero">Inicio</a></li>
+                    <li><a class="nav-link" href="#sec-1">Bajo la nieve</a></li>
+                   <li><a class="nav-link" href="#sec-2">Personajes</a></li>
+                   <li><a class="nav-link" href="#sec-3">Producción</a></li>
+                   <li><a class="nav-link" href="#sec-4">Comentar</a></li> 
+                    </ul>
+                </div>
+            </div>   
+        </div>
+</nav>
+</header>
+
+<section  id="hero" class="container-lg mb-2 mb-sm-4 p-lg-4">
+          <section class="text-center d-lg-none">
+                 <div class="d-inline-flex flex-column align-items-end mb-2 mb-sm-4">
+                      <h1 id="titulo" class="fw-medium mb-0 lh-1">EL ETERNAUTA</h1>
+                      <p id="sub-titulo" class="lh-1 lead mb-0 color">una historia de H.G.Oesterheld</p>
+                </div>
+          </section> 
+
+          <div class=" d-none d-lg-block">
+          <section class="row  align-items-center justify-content-between">
+                 <div class="col-lg-8 d-flex flex-column align-items-start mb-2 mb-sm-4">
+                      <h1 id="titulo-2" class="fw-medium mb-0 lh-1">EL <br> ETERNAUTA</h1>
+                      <p id="sub-titulo-2" class="lh-1 lead mb-0 color">una historia de H.G.Oesterheld</p>
+                </div>
+
+                <div class="col-lg-4 text-start ps-5">
+                  <p class="fs-5 fw-light">Después de una nevada mortal un grupo de sobrevivientes deberá resistir a una amenaza desconocida.</p>
+                 <div class="d-flex gap-2 text-uppercase mb-md-3">                   
+                     <a class="btn btn-primary w-auto fs-6 fw-medium" href="#trailer">ver trailer</a>
+                     <a class="btn btn-primary w-auto fs-6 fw-medium d-none d-sm-block" href="#sec-4">comentar</a>
+                </div>
+                </div>
+          </section>
+          </div>
+
+<section id="carousel-automatico" class="carousel slide rounded-3 overflow-hidden" data-bs-ride="carousel">
+  <div class="carousel-inner ratio ratio-16x9">
+    
+    <figure class="carousel-item active">
+      <img src="./imagenes/retrato-compu.webp" 
+           class="d-none d-xl-block w-100 object-fit-cover rounded-3"
+           alt="protagonista, Juan Salvo, mirando a la cámara">
+      
+      <img src="./imagenes/retrato-tablet.webp" 
+           class="d-none d-md-block d-xl-none w-100 object-fit-cover rounded-3" 
+           alt="protagonista, Juan Salvo, mirando a la cámara">
+      
+      <img src="./imagenes/retrato-celu.webp" 
+           class="d-block d-md-none w-100 object-fit-cover rounded-3" 
+           alt="protagonista, Juan Salvo, mirando a la cámara">
+    </figure>
+
+      <figure class="carousel-item">
+      <img src="./imagenes/puente-saavedra-compu.webp" 
+           class="d-none d-xl-block w-100 object-fit-cover rounded-3"
+           alt="protagonistas observando barricada de automóviles en el puente saavedra">
+      
+      <img src="./imagenes/puente-saavedra-tablet.webp" 
+           class="d-none d-md-block d-xl-none w-100 object-fit-cover rounded-3" 
+           alt="protagonistas observando barricada de automóviles en el puente saavedra">
+      
+      <img src="./imagenes/puente-saavedra-celular.webp" 
+           class="d-block d-md-none w-100 object-fit-cover rounded-3" 
+           alt="-...">
+    </figure>
+
+     <figure class="carousel-item">
+      <img src="./imagenes/caminata-compu.webp" 
+           class="d-none d-xl-block w-100 object-fit-cover rounded-3"
+           alt="protagonista, Juan Salvo, cáminando en la niebe sosteniendo un rifle">
+      
+      <img src="./imagenes/caminata-tablet.webp" 
+           class="d-none d-md-block d-xl-none w-100 object-fit-cover rounded-3" 
+           alt="protagonista, Juan Salvo, cáminando en la niebe sosteniendo un rifle">
+      
+      <img src="./imagenes/caminata-celular.webp" 
+           class="d-block d-md-none w-100 object-fit-cover rounded-3" 
+           alt="protagonista, Juan Salvo, cáminando en la niebe sosteniendo un rifle">
+    </figure>
+
+
+  </div>
+</section>  
+    
+<div class="mt-2 mt-sm-3  d-flex justify-content-end gap-2 text-uppercase d-lg-none">
+   <a class="btn btn-primary w-auto fs-6 fw-medium" href="#trailer">ver trailer</a>
+   <a class="btn btn-primary w-auto fs-6 fw-medium d-none d-sm-block" href="#sec-4">comentar</a>
+</div>
+</section>
+
+<main id="sec-1" class="container-lg px-4 px-sm-5 mt-4">
+   <div class="container-fluid mt-2 ">
+             <div class="row text-center">
+             <p class="col p-3  bg-primary-subtle fw-medium">Lanzamiento 30 de abril de 2025</p>
+             <p class="col p-3 bg-primary-subtle fw-medium border border-end-0 border-top-0 border-bottom-0  border-2">Mini-serie: 6 episodios</p>
+             <p class="col p-3 bg-primary-subtle fw-medium d-none d-md-block border-start border-2">Top10 global</p>
+             </div>
+    </div>
+
+    <h2 class="display-4 border-bottom pb-1">Bajo la nieve</h2> 
+
+<section class="d-block d-lg-none">
+<p class="mt-lg-3">La serie <em>El Eternauta</em> reinterpreta una de las historietas más emblemáticas del siglo XX, escrita por <strong>Héctor Germán Oesterheld</strong>, para traerla al presente con una fuerza visual y emocional renovada. Ambientada en un <em>Buenos Aires</em> reconocible y cercano, la historia comienza con un acontecimiento inesperado: una  <strong>nevada misteriosa</strong> que convierte la ciudad en un escenario de peligro y desconcierto. Lo cotidiano se desmorona de un instante a otro, dando paso a una atmósfera de aislamiento, miedo y resistencia.</p>
+
+    <p>En el centro del relato se encuentra <strong>Juan Salvo</strong>, un hombre común que, junto a su familia y amigos, se enfrenta a lo impensado, dando inicio a una odisea que combina el drama íntimo con la lucha colectiva. A través de su mirada, la serie explora la fragilidad de la vida cotidiana y la capacidad humana para sobreponerse incluso en las circunstancias más adversas.</p>
+
+    <p>A medida que el peligro se expande, <em>Buenos Aires</em> se convierte en un personaje más: sus calles vacías, sus casas cerradas y sus monumentos cubiertos de nieve reflejan el colapso de una sociedad que busca mantener el orden ante lo desconocido. En ese paisaje desolado, la <strong>solidaridad</strong> y el ingenio se vuelven herramientas esenciales para sobrevivir, mientras la desconfianza y el temor amenazan con quebrar los lazos que unen a las personas.</p>
+
+      <figure class="d-lg-none w-auto px-0">
+       <img src="./imagenes/marciano-celular.webp" class="img-fluid m-auto d-md-none" alt="...">
+       <img src="./imagenes/marciano-compu.webp" class="img-fluid m-auto d-none d-md-block" alt="...">
+      </figure>
+
+      <div id="desplegable-1" class="d-lg-none">
+    <div class="collapse" id="collapseSeccion1">
+        <div>
+          <p>Uno de los grandes aciertos de <em>El Eternauta</em> es la tensión constante entre lo <em>cotidiano y lo extraordinario</em>. La serie muestra cómo los personajes, despojados de toda certeza, deben adaptarse rápidamente a un entorno hostil y cambiante. Lo que en un principio parece una historia de ciencia ficción se transforma en un retrato profundamente humano sobre la <strong>resistencia y la cooperación.</strong></p>
+
+          <p>El relato avanza con ritmo ágil y cargado de suspenso, pero también se detiene en momentos de introspección que revelan la dimensión moral y emocional del conflicto. La amenaza externa funciona como un espejo que expone las luces y sombras del comportamiento humano: el miedo, la traición, el coraje y la esperanza. Cada episodio profundiza en estos matices, generando un relato que combina acción, emoción y pensamiento crítico.</p>
+
+         <p>En definitiva, <em>El Eternauta</em> no es solo una historia sobre una invasión o un desastre inexplicable, sino una reflexión sobre la <strong>identidad colectiva</strong>, la memoria y la capacidad de los pueblos para <em>resistir</em> unidos ante lo desconocido. Con una realización técnica impecable y una atmósfera cargada de tensión, la serie logra actualizar el mensaje original de Oesterheld, manteniendo vivo su llamado a la solidaridad, la empatía y la lucha compartida.</p>
+        </div>  
+    </div>
+
+    <div id="contenedor-botones-1" class="d-flex justify-content-end gap-2 text-uppercase">
+        <a id="mas-1" class="btn btn-primary" data-bs-toggle="collapse" href="#collapseSeccion1" role="button">ver más</a>
+       
+        <a id="menos-1" class="btn btn-primary align-items-end" data-bs-toggle="collapse" data-bs-target="#collapseSeccion1">        ver menos</a>
+    </div>
+      </div>
+</section>
+
+<section class="d-none d-lg-block">
+
+<div>
+ <figure id="marciano-vertical" class="col float-start mb-2 me-3 d-none d-lg-block ratio-2x3"> 
+      <img class="w-100 img-fluid" src="./imagenes/intento.webp" alt="">
+  </figure>
+
+<p class="mt-3 p-3">La serie <em>El Eternauta</em> reinterpreta una de las historietas más emblemáticas del siglo XX, escrita por <strong>Héctor Germán Oesterheld</strong>, para traerla al presente con una fuerza visual y emocional renovada. Ambientada en un <em>Buenos Aires</em> reconocible y cercano, la historia comienza con un acontecimiento inesperado: una  <strong>nevada misteriosa</strong> que convierte la ciudad en un escenario de peligro y desconcierto. Lo cotidiano se desmorona de un instante a otro, dando paso a una atmósfera de aislamiento, miedo y resistencia.</p>
+
+<p>En el centro del relato se encuentra <strong>Juan Salvo</strong>, un hombre común que, junto a su familia y amigos, se enfrenta a lo impensado, dando inicio a una odisea que combina el drama íntimo con la lucha colectiva. A través de su mirada, la serie explora la fragilidad de la vida cotidiana y la capacidad humana para sobreponerse incluso en las circunstancias más adversas.</p>
+
+<p>A medida que el peligro se expande, <em>Buenos Aires</em> se convierte en un personaje más: sus calles vacías, sus casas cerradas y sus monumentos cubiertos de nieve reflejan el colapso de una sociedad que busca mantener el orden ante lo desconocido. En ese paisaje desolado, la <strong>solidaridad</strong> y el ingenio se vuelven herramientas esenciales para sobrevivir, mientras la desconfianza y el temor amenazan con quebrar los lazos que unen a las personas.</p>
+
+    
+</div>
+
+<div id="desplegable-2">
+    <div class="collapse" id="collapseSeccion2">
+        <div>           
+          <p>Uno de los grandes aciertos de <em>El Eternauta</em> es la tensión constante entre lo <em>cotidiano y lo extraordinario</em>. La serie muestra cómo los personajes, despojados de toda certeza, deben adaptarse rápidamente a un entorno hostil y cambiante. Lo que en un principio parece una historia de ciencia ficción se transforma en un retrato profundamente humano sobre la <strong>resistencia y la cooperación.</strong></p>
+
+          <p>El relato avanza con ritmo ágil y cargado de suspenso, pero también se detiene en momentos de introspección que revelan la dimensión moral y emocional del conflicto. La amenaza externa funciona como un espejo que expone las luces y sombras del comportamiento humano: el miedo, la traición, el coraje y la esperanza. Cada episodio profundiza en estos matices, generando un relato que combina acción, emoción y pensamiento crítico.</p>
+
+         <p>En definitiva, <em>El Eternauta</em> no es solo una historia sobre una invasión o un desastre inexplicable, sino una reflexión sobre la <strong>identidad colectiva</strong>, la memoria y la capacidad de los pueblos para <em>resistir</em> unidos ante lo desconocido. Con una realización técnica impecable y una atmósfera cargada de tensión, la serie logra actualizar el mensaje original de Oesterheld, manteniendo vivo su llamado a la solidaridad, la empatía y la lucha compartida.</p>
+        </div>  
+    </div>
+
+    <div id="contenedor-botones-2" class="d-flex justify-content-center gap-2 text-uppercase border-top pt-3 mt-5">
+        <a id="mas-2" class="btn btn-primary" data-bs-toggle="collapse" href="#collapseSeccion2" role="button">ver más</a>
+       
+        <a id="menos-2" class="btn btn-primary align-items-end" data-bs-toggle="collapse" data-bs-target="#collapseSeccion2">        ver menos</a>
+    </div>    
+</div>
+
+
+</section>
+
+</main>
+
+<section id="sec-2" class="container-lg px-4 px-sm-5 section mt-4">
+
+<figure class="transition-image w-100">
+  <img src="./imagenes/grabacion.webp" alt="" class="w-100 rounded-3">
+</figure>
+
+     <h2 class="display-4 mt-2 border-bottom pb-1">Personajes</h2> 
+     <p>En <strong>El Eternauta</strong>, los personajes no son simples testigos de una catástrofe, sino el <strong>corazón mismo del relato</strong>. Cada uno representa una forma distinta de enfrentar lo desconocido: desde la <em>valentía</em> y la <em>solidaridad</em> hasta el <em>miedo</em> y la <em>desesperanza</em>. A través de ellos, la historia muestra cómo lo extraordinario revela la verdadera naturaleza humana.</p>
+
+     <p>En un contexto donde el mundo se desmorona, sus decisiones, vínculos y contradicciones construyen un retrato colectivo de <strong>resistencia</strong>, <strong>empatía</strong> y <strong>transformación</strong>.</p> 
+
+        <section class="container-fluid ">
+          <div class="row g-3 m-auto" id="tarjetas-bg">
+        
+            <div class="col border-0 mb-md-2 ">
+                <article class="card p-0 mx-auto border-0 rounded bg-transparent shadow">
+                   <figure class="m-0">
+                       <img src="./imagenes/darin-tarjeta.webp" class="card-img-top" alt="Juan Salvo">
+                 </figure>
+                   <div class="card-body p-2 w-100 rounded-bottom-3">
+                     <h3 class="card-title mb-1">Juan Salvo</h3>
+                     <p class="mb-1 fw-light">Protágonista</p>
+                     <div class="text-end">
+                        <a class="btn btn-primary p-1 d-inline-block" href="#modalJuanSalvo" role="button" data-bs-toggle="modal" data-bs-target="#modalJuanSalvo">Conocer</a>  
+                    </div>    
+                        
+                  </div>
+                </article>
+            </div>                      
+
+              <div class="col border-0 mb-md-2">
+                <article class="card p-0 mx-auto border-0 rounded bg-transparent shadow">
+                   <figure class="m-0">
+                       <img src="./imagenes/carla-peterson-tarjeta.webp" class="card-img-top" alt="Juan Salvo">
+                 </figure>
+                   <div class="card-body p-2 w-100 rounded-bottom-3">
+                     <h3 class="card-title mb-1">Elena</h3>
+                     <p class="mb-1 fw-light">Co-protagonista</p>
+                     <div class="text-end">
+                        <a class="btn btn-primary p-1 d-inline-block" href="#modalelena" role="button" data-bs-toggle="modal" data-bs-target="#modalelena">Conocer</a>  
+                    </div>    
+                        
+                  </div>
+                </article>
+            </div>
+
+               <div class="col border-0 mb-md-2">
+                <article class="card p-0 mx-auto border-0 rounded bg-transparent shadow">
+                   <figure class="m-0">
+                       <img src="./imagenes/cesar-troncoso-tarjeta.webp" class="card-img-top ratio" alt="Juan Salvo">
+                 </figure>
+                   <div class="card-body p-2 w-100 rounded-bottom-3">
+                     <h3 class="card-title mb-1">Favalli</h3>
+                     <p class="mb-1 fw-light">Personaje secundario</p>
+                     <div class="text-end">
+                        <a class="btn btn-primary p-1 d-inline-block" href="#modalfavalli" role="button" data-bs-toggle="modal" data-bs-target="#modalfavalli">Conocer</a>  
+                    </div>    
+                        
+                  </div>
+                </article>
+            </div>
+
+                <div class="col border-0 mb-md-2">
+                <article class="card p-0 mx-auto border-0 rounded bg-transparent shadow">
+                   <figure class="m-0">
+                       <img src="./imagenes/marcelo-subiotto-tarjeta.webp" class="card-img-top ratio" alt="Juan Salvo">
+                 </figure>
+                   <div class="card-body p-2 w-100 rounded-bottom-3">
+                     <h3 class="card-title mb-1">Lucas</h3>
+                     <p class="mb-1 fw-light">Personaje secundario</p>
+                     <div class="text-end">
+                        <a class="btn btn-primary p-1 d-inline-block" href="#modallucas" role="button" data-bs-toggle="modal" data-bs-target="#modallucas">Conocer</a>  
+                    </div>    
+                        
+                  </div>
+                </article>
+            </div>
+
+           
+               <div class="col border-0 mb-md-2">
+                <article class="card p-0 mx-auto border-0 rounded bg-transparent shadow">
+                  <figure class="m-0">
+                       <img src="./imagenes/staltari-cardena-tarjeta.webp" class="card-img-top ratio" alt="Juan Salvo">
+                 </figure>
+                   <div class="card-body p-2 w-100 rounded-bottom-3">
+                     <h3 class="card-title mb-1">Omar e Inga</h3>
+                     <p class="mb-1 fw-light">personajes secundarios</p>
+                     <div class="text-end">
+                        <a class="btn btn-primary p-1 d-inline-block" href="#omareinga" role="button" data-bs-toggle="modal" data-bs-target="#omareinga">Conocer</a>  
+                    </div>    
+                        
+                  </div>
+                </article>
+            </div>
+            
+
+         </div>  
+         
+    <div>
+
+              <div class="modal fade shadow p-3 mb-5" id="modalJuanSalvo" aria-labelledby="modalJuanSalvo" aria-hidden="true">
+                 <div class="modal-dialog modal-dialog-centered">
+                   <section class="modal-content ">
+                       <header class="modal-header border-primary border-bottom">
+                           <h3 class="modal-title">Juan Salvo</h3>
+                       </header>
+            
+                       <div class="modal-body">                        
+                       <p class="fw-light mb-2">Interpretado por: Ricardo Darín</p>
+                        <p class="mb-0 fw-normal">Hombre común convertido en líder por necesidad. Su lucha no busca gloria, sino proteger a los suyos y mantener viva la idea de comunidad en medio del horror.</p>
+                        </div>  
+                        
+                        <footer class="modal-footer pt-0 border-top border-primary">
+                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                       </footer>
+                     </section>
+                 </div>
+              </div>              
+
+
+              <div class="modal fade shadow p-3 mb-5" id="modalelena" aria-labelledby="modalelena" aria-hidden="true">
+                 <div class="modal-dialog modal-dialog-centered">
+                   <section class="modal-content ">
+                       <header class="modal-header border-primary border-bottom">
+                           <h3 class="modal-title">Elena</h3>
+                       </header>
+            
+                       <div class="modal-body">
+                       <p class="fw-light mb-2">Interpretado por: Carla Peterson</p>
+                        <p class="mb-0 fw-normal">Médica, madre y sostén del grupo. Su empatía se vuelve resistencia cuando la ciencia y la razón ya no alcanzan. Actúa desde la compasión y la responsabilidad colectiva</p>
+                        </div>  
+                        
+                        <footer class="modal-footer pt-0 border-top border-primary">
+                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                       </footer>
+                     </section>
+                 </div>
+              </div>              
+
+ 
+              <div class="modal fade shadow p-3 mb-5" id="modalfavalli" aria-labelledby="modalfavalli" aria-hidden="true">
+                 <div class="modal-dialog modal-dialog-centered">
+                   <section class="modal-content ">
+                       <header class="modal-header border-primary border-bottom">
+                           <h3 class="modal-title">Favalli</h3>
+                       </header>
+            
+                       <div class="modal-body">
+                       <p class="fw-light mb-2">Interpretado por: César Troncoso</p>
+                        <p class="mb-0 fw-normal">Profesor de física, racional y metódico. Su mente brillante permite que el grupo sobreviva, aunque su lucidez lo condena a entender demasiado.</p>
+                        </div>  
+                        
+                        <footer class="modal-footer pt-0 border-top border-primary">
+                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                       </footer>
+                     </section>
+                 </div>
+              </div> 
+
+
+              <div class="modal fade shadow p-3 mb-5" id="modallucas" aria-labelledby="modallucas" aria-hidden="true">
+                 <div class="modal-dialog modal-dialog-centered">
+                   <section class="modal-content ">
+                       <header class="modal-header border-primary border-bottom">
+                           <h3 class="modal-title">Lucas</h3>
+                       </header>
+            
+                       <div class="modal-body">
+                       <p class="fw-light mb-2">Interpretado por: Marcelo Subiotto</p>
+                        <p class="mb-0 fw-normal">Docente y activista, defiende sus principios incluso cuando el mundo se desmorona. Idealista, crítico y profundamente humano, es la conciencia moral del grupo</p>
+                        </div>  
+                        <footer class="modal-footer pt-0 border-top border-primary">
+                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                       </footer>
+                     </section>
+                 </div>
+              </div> 
+
+
+              <div class="modal fade shadow p-3 mb-5" id="omareinga" aria-labelledby="omareinga" aria-hidden="true">
+                 <div class="modal-dialog modal-dialog-centered">
+                   <section class="modal-content ">
+                       <header class="modal-header border-primary border-bottom">
+                           <h3 class="modal-title">Omar e Inga</h3>
+                       </header>
+            
+                       <div class="modal-body">
+                       <p class="fw-light mb-2">Interpretados por: Ariel Staltari y  Orianna Cárdenas</p>
+                        <p class="mb-0 fw-normal">Dos sobrevivientes que representan al pueblo y a la nueva Argentina.Omar, trabajador y migrante retornado, encarna la experiencia y la perseverancia del que nunca se rinde. Inga, joven repartidora venezolana, simboliza la energía y diversidad de una generación que aprendió a resistir antes del fin del mundo.</p>
+                        </div>  
+                        
+                        <footer class="modal-footer pt-0 border-top border-primary">
+                         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                       </footer>
+                     </section>
+                 </div>
+              </div>          
+    </div>              
+        </section>
+
+</section>
+
+<section id="sec-3" class="container-lg px-4 px-sm-5 section">
+  <h2 class="display-4 border-bottom pb-1">Producción</h2>
+
+  <p>La producción de <em>El Eternauta</em>, desarrollada por <strong>Netflix</strong> en colaboración con <strong>K&amp;S Films</strong>, representa un punto de inflexión para la industria audiovisual argentina. El proyecto demandó un nivel de planificación y recursos pocas veces visto en el país, con la construcción de grandes sets que recrean espacios emblemáticos de <em>Buenos Aires</em>. Estas locaciones permiten combinar el <strong>realismo urbano</strong> con una estética de <em>ciencia ficción</em>, creando un universo visual que se siente a la vez cercano y extraordinario.</p>
+
+  <p>Uno de los aspectos más innovadores fue la incorporación de <strong>pantallas LED de gran escala</strong>, una tecnología utilizada en producciones internacionales de alto presupuesto. Este sistema posibilitó la <em>integración de escenarios virtuales en tiempo real</em> reduciendo la dependencia de los fondos digitales en posproducción y otorgando mayor naturalidad a la interacción entre actores y entornos.</p>
+
+  <section id="trailer" class="rounded-3 overflow-hidden mb-3">
+      <div class="ratio ratio-16x9">
+          <iframe src="https://www.youtube.com/embed/Y5fbyh_xPXo?autoplay=1&muted=1si=Y-eGfVAOIUqvT5gH&amp;controls=0" allow="accelerometer;clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+  </section>
+
+          <div class="container-fluid mt-2">
+             <div class="row text-center">
+             <p class="col p-3 p-md-4 bg-primary-subtle">inversión de <span class="h4">15 millones</span> de dólares</p>
+             <p class="col p-3 p-md-4 bg-primary-subtle  border border-end-0 border-top-0 border-bottom-0  border-2">alrededor de <span class="h4">2.900 personas</span> involucradas</p>
+             <p class="col p-4 bg-primary-subtle d-none d-sm-block border-start border-2"><span class="h4">18 meses</span> de post-producción</p>
+             </div>
+          </div>
+
+  <div id="desplegable-3">
+    <div class="collapse container-fluid" id="collapseSeccion3">
+        <div class="row">
+           <p class="col-12 col-md-6">Bajo la dirección de <strong>Bruno Stagnaro</strong>, el rodaje se extendió durante varios meses y supuso una logística compleja, tanto en exteriores como en estudios. Se emplearon <em>cámaras de última generación</em> con sensores de alta resolución para capturar la riqueza visual y garantizar la coherencia cromática de cada secuencia, clave para mantener la atmósfera envolvente de la historia.</p>
+
+           <p class="mb-1 col-12 col-md-6">A estos recursos se sumó un meticuloso trabajo de <strong>efectos visuales (VFX)</strong> y <strong>sonido</strong>, diseñados para potenciar la inmersión del espectador sin perder el anclaje realista del relato. Esta serie no solo actualiza un clásico fundamental de la historieta argentina, sino que establece un nuevo estándar técnico y artístico que proyecta al país hacia una escala de producción internacional.</p>
+        </div>  
+    </div>
+
+    <div id="contenedor-botones-3" class="d-flex justify-content-end gap-2 text-uppercase">
+        <a id="mas-3" class="btn btn-primary" data-bs-toggle="collapse" href="#collapseSeccion3" role="button">ver más</a>
+       
+        <a id="menos-3" class="btn btn-primary align-items-end" data-bs-toggle="collapse" data-bs-target="#collapseSeccion3">ver menos</a>
+    </div>
+
+
+   </div>
+</section>
+
+<section id="sec-4" class="px-4 px-sm-5 container-lg section">
+    <h2 class="display-4 mt-3 border-bottom pb-1 mt-3 text-start">Queremos saber tu opinión</h2>
+    <p class="h3 fw-light">¿Disfrutaste la serie? ¡Nos encantaría saber tu opinión!</p>
+    <p>Déjanos tu <strong>comentario sobre qué te pareció</strong> y cuáles son tus expectativas para las <em>próximas temporadas</em><p>
+
+    <div class="bg-primary-subtle p-3 py-4 rounded-4 mx-auto shadow" id="formulario">
+    <form action="formulario.php" method="POST" class="needs-validation" novalidate>
+      
+  <div class="container p-0 m-0">
+    <div class="row">
+      <div class=" col-12 col-md-6 mb-3 mb-sm-4">
+        <label for="nombre" class="h5 fw-medium primary-text-emphasis">Nombre completo</label>
+        <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre va aquí" required>
+        <div class="invalid-feedback">Por favor, ingresa tu nombre completo.</div>
+      </div>
+
+  
+      <div class=" col-12 col-md-6 mb-3 mb-sm-4">
+        <label for="email" class="h5 fw-medium primary-text-emphasis">Correo electrónico</label>
+        <input type="email" class="form-control" id="email" name="email" placeholder="nombre@ejemplo.com" required>
+        <div class="invalid-feedback">tu correo electrónico no es válido</div>
+      </div>
+    </div>
+  </div>
+
+    <div class="mb-3 mb-sm-4" id="check-area">
+        <label class="h5 fw-medium primary-text-emphasis">¿Cómo calificarías la serie?</label>
+        <div class="d-flex gap-2 gap-sm-3 flex-wrap justify-content-around py-2">
+        
+
+          <div class="form-check">
+            <input class="form-check-input agrandado me-2" type="radio" name="calificacion" id="mala" value="mala" required>
+            <label class="form-check-label primary-text-emphasis fs-sm-5" for="mala">Mala</label> 
+             <div class="invalid-feedback">selecciona una calificación.</div>
+          </div>
+
+          <div class="form-check">
+            <input class="form-check-input agrandado me-2" type="radio" name="calificacion" id="regular" value="regular" required>
+            <label class="form-check-label primary-text-emphasis fs-sm-5" for="regular">Regular</label>
+          </div>
+
+          <div class="form-check">
+            <input class="form-check-input agrandado me-2" type="radio" name="calificacion" id="buena" value="buena" required>
+            <label class="form-check-label primary-text-emphasis fs-sm-5" for="buena">Buena</label>
+          </div>
+
+         </div>
+    </div>
+
+      <div class="pb-3 mb-3 mb-sm-4 border-bottom">
+        <label for="mensaje" class="h5 fw-medium primary-text-emphasis">Mensaje</label>
+        <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        <div class="invalid-feedback">Por favor, escribe un mensaje.</div>
+      </div>
+
+      <div class="d-flex justify-content-end gap-2">
+         <button type="reset" class="btn btn-outline-secondary">Borrar</button>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </div>
+
+    </form>
+    </div>
+
+</section>
+
+
+<div class="contenedor-subir overflow-hidden">
+  <a href="#" class="shadow-lg subir-1"><img src="./imagenes/subir-xl.png" class="d-none d-md-block" alt=""></a>
+  <a href="#" class="shadow-lg subir-2"><img src="./imagenes/subir-s.png" class="d-block d-md-none" alt="" ></a>
+</div>
+
+
+<footer class="container-fluid text-center py-3 border-top mt-5 container-lg section align-items-center">
+    <div class="d-flex justify-content-between align-items-center py-3">
+
+        <div class="">
+            <ul class="list-inline mb-0 ">
+                <li class="list-inline-item">
+                    <a href="https://www.instagram.com/" target="_blank" class="text-decoration-none border-0"> 
+                      <img src="./imagenes/insta-xl.png" class="border-0  d-none d-md-block" alt="Instagram">
+                      <img src="./imagenes/insta-s.png" class="border-0 d-block d-md-none" alt="Instagram">
+                       
+                    </a>
+                </li>
+                <li class="list-inline-item mx-2">
+                    <a href="https://www.facebook.com/" target="_blank">
+                      <img src="./imagenes/face-xl.png" class="border-0  d-none d-md-block" alt="facebook">
+                      <img src="./imagenes/face-s.png" class="border-0 d-block d-md-none" alt="facebook">
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a href="https://x.com/" target="_blank">
+                        <img src="./imagenes/x-xl.png" class="border-0  d-none d-md-block" alt="twitter">
+                      <img src="./imagenes/x-s.png" class="border-0 d-block d-md-none" alt="twitter">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-12 text-center">
+            <small>&copy; Dante Cammareri - maquetado y desarrollo web - 2025 - [DMMA2P]</small>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script>
+    (function () {
+      'use strict'
+      const forms = document.querySelectorAll('.needs-validation')
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault()
+            event.stopPropagation()
+          }
+          form.classList.add('was-validated')
+        }, false)
+      })
+    })()
+  </script>
+
+</body>
+</html>
